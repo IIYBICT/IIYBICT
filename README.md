@@ -29,8 +29,6 @@
 
 ### 🐍 贡献热力图（会动的蛇蛇）
 
-![Snake animation](https://github.com/IIYBICT/IIYBICT/blob/output/github-contribution-grid-snake.svg)
-
 </div>
 
 <br/>
@@ -41,8 +39,6 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IIYBICT&layout=compact&hide_border=true&bg_color=1e1e2e&title_color=FF79C6&text_color=cdd6f4" alt="Top Langs" height="180" />
 
 <br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=IIYBICT&theme=dracula&no-frame=true&column=7&margin-w=8" alt="Trophy" />
 
 </div>
 
